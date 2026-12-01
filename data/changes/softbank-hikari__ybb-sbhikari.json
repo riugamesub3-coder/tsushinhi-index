@@ -1,0 +1,31 @@
+{
+  "key": "softbank-hikari__ybb-sbhikari",
+  "providerId": "softbank-hikari",
+  "providerName": "ソフトバンク光",
+  "sourceUrl": "https://www.softbank.jp/ybb/sbhikari/",
+  "events": [
+    {
+      "detectedAt": "2026-12-01T09:58:36.603Z",
+      "previousCollectedAt": "2026-11-30T02:45:01.811Z",
+      "sourceUrl": "https://www.softbank.jp/ybb/sbhikari/",
+      "source": "pricing-page",
+      "needsReview": false,
+      "changes": [
+        {
+          "label": "月額基本料金",
+          "before": [
+            5720
+          ],
+          "after": [
+            6050
+          ],
+          "delta": 330
+        }
+      ],
+      "addedLabels": 6,
+      "removedLabels": 11
+    }
+  ],
+  "lastEventAt": "2026-12-01T09:58:36.603Z",
+  "totalEvents": 1
+}

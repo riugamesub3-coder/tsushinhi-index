@@ -3,7 +3,7 @@
   "providerId": "docomo-hikari",
   "providerName": "ドコモ光",
   "url": "https://www.docomo.ne.jp/internet/hikari/charge/10g_type_c/",
-  "collectedAt": "2026-11-30T02:44:55.296Z",
+  "collectedAt": "2026-12-01T09:58:30.190Z",
   "points": [
     {
       "label": "」「ギガホ」「ギガライト（3GB超）」の契約者は",
@@ -11,7 +11,7 @@
       "raw": "1,100円"
     },
     {
-      "label": "」「ドコモ mini」の契約者は月額料金から",
+      "label": "i2」「ドコモ mini」の契約者は月額料金から",
       "value": 1210,
       "raw": "1,210円"
     },
@@ -51,9 +51,9 @@
       "raw": "5,500円"
     },
     {
-      "label": "月額基本料金を6か月目まで",
-      "value": 500,
-      "raw": "500円"
+      "label": "月額基本料金を12か月目まで",
+      "value": 2970,
+      "raw": "2,970円"
     },
     {
       "label": "永年最大",
