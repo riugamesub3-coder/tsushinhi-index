@@ -5,6 +5,42 @@
   "firstCollectedAt": "2026-08-23T09:31:31.945Z",
   "notices": [
     {
+      "date": "2026-12-08",
+      "url": "https://www.docomo.ne.jp/info/news_release/2026/12/08_00.html",
+      "categories": [],
+      "relevant": false,
+      "firstSeenAt": "2026-12-08T07:08:45.569Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_1.pdf",
+      "categories": [
+        "campaign"
+      ],
+      "relevant": true,
+      "firstSeenAt": "2026-12-08T07:08:45.569Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261207101000_2.pdf",
+      "categories": [
+        "campaign"
+      ],
+      "relevant": true,
+      "firstSeenAt": "2026-12-08T07:08:45.569Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261207_c1.pdf",
+      "categories": [],
+      "relevant": false,
+      "firstSeenAt": "2026-12-08T07:08:45.569Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
       "date": "2026-12-01",
       "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261201101000_1.pdf",
       "categories": [
@@ -992,6 +1028,6 @@
       "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
     }
   ],
-  "lastCollectedAt": "2026-12-07T02:37:16.269Z",
-  "totalNotices": 114
+  "lastCollectedAt": "2026-12-08T07:08:45.569Z",
+  "totalNotices": 118
 }
