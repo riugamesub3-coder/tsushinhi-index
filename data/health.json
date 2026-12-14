@@ -1,16 +1,10 @@
 {
-  "checkedAt": "2026-12-14T09:34:53.041Z",
+  "checkedAt": "2026-12-14T12:40:12.240Z",
   "summary": {
     "total": 26,
-    "ok": 25,
-    "failed": 1,
-    "escalated": [
-      {
-        "key": "health:https://mineo.jp/price/mypita/",
-        "consecutive": 14,
-        "staleSince": "2026-12-01T10:00:34.152Z"
-      }
-    ],
+    "ok": 26,
+    "failed": 0,
+    "escalated": [],
     "excludedProviders": [
       {
         "id": "so-net-hikari",
@@ -38,9 +32,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 201,
+      "hits": 207,
       "bytes": 151015,
-      "elapsedMs": 717,
+      "elapsedMs": 640,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -53,9 +47,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 312,
+      "hits": 324,
       "bytes": 209346,
-      "elapsedMs": 675,
+      "elapsedMs": 750,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -70,7 +64,7 @@
       "httpStatus": 200,
       "hits": 111,
       "bytes": 14155,
-      "elapsedMs": 2251,
+      "elapsedMs": 2308,
       "feeds": [
         "https://www.nuro.jp/assets/inc/news-release/list-generated.json",
         "https://www.nuro.jp/assets/inc/news-release/list-editorial.html"
@@ -86,9 +80,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 65,
+      "hits": 68,
       "bytes": 54670,
-      "elapsedMs": 16,
+      "elapsedMs": 55,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -101,9 +95,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 33,
+      "hits": 32,
       "bytes": 83348,
-      "elapsedMs": 7,
+      "elapsedMs": 27,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -118,7 +112,7 @@
       "httpStatus": 200,
       "hits": 40,
       "bytes": 31767,
-      "elapsedMs": 796,
+      "elapsedMs": 696,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -133,7 +127,7 @@
       "httpStatus": 200,
       "hits": 40,
       "bytes": 32584,
-      "elapsedMs": 167,
+      "elapsedMs": 145,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -148,7 +142,7 @@
       "httpStatus": 200,
       "hits": 27,
       "bytes": 23962,
-      "elapsedMs": 176,
+      "elapsedMs": 144,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -163,7 +157,7 @@
       "httpStatus": 200,
       "hits": 81,
       "bytes": 95839,
-      "elapsedMs": 53,
+      "elapsedMs": 25,
       "robotsNote": "Allow: /",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -178,7 +172,7 @@
       "httpStatus": 200,
       "hits": 42,
       "bytes": 31230,
-      "elapsedMs": 1785,
+      "elapsedMs": 908,
       "robotsNote": "Allow: /",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -191,9 +185,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 81,
+      "hits": 11,
       "bytes": 159561,
-      "elapsedMs": 398,
+      "elapsedMs": 224,
       "robotsNote": "robots.txt なし（制限なしとみなす）",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -206,9 +200,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 22,
+      "hits": 7,
       "bytes": 172938,
-      "elapsedMs": 392,
+      "elapsedMs": 354,
       "robotsNote": "robots.txt なし（制限なしとみなす）",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -221,9 +215,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 22,
+      "hits": 12,
       "bytes": 232791,
-      "elapsedMs": 415,
+      "elapsedMs": 386,
       "robotsNote": "robots.txt なし（制限なしとみなす）",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -236,9 +230,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 35,
+      "hits": 13,
       "bytes": 213358,
-      "elapsedMs": 551,
+      "elapsedMs": 384,
       "robotsNote": "robots.txt なし（制限なしとみなす）",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -253,7 +247,7 @@
       "httpStatus": 200,
       "hits": 24,
       "bytes": 126126,
-      "elapsedMs": 205,
+      "elapsedMs": 182,
       "robotsNote": "robots.txt なし（制限なしとみなす）",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -266,9 +260,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 4,
+      "hits": 7,
       "bytes": 84632,
-      "elapsedMs": 1569,
+      "elapsedMs": 1379,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -281,9 +275,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 62,
+      "hits": 36,
       "bytes": 84868,
-      "elapsedMs": 39,
+      "elapsedMs": 146,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -296,9 +290,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 19,
+      "hits": 22,
       "bytes": 315238,
-      "elapsedMs": 17,
+      "elapsedMs": 2605,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -311,9 +305,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 8,
+      "hits": 6,
       "bytes": 32141,
-      "elapsedMs": 659,
+      "elapsedMs": 585,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -326,9 +320,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 10,
+      "hits": 13,
       "bytes": 36933,
-      "elapsedMs": 507,
+      "elapsedMs": 476,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -343,7 +337,7 @@
       "httpStatus": 200,
       "hits": 6,
       "bytes": 31051,
-      "elapsedMs": 446,
+      "elapsedMs": 149,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -356,9 +350,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 47,
+      "hits": 5,
       "bytes": 118684,
-      "elapsedMs": 567,
+      "elapsedMs": 755,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -371,9 +365,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 73,
+      "hits": 60,
       "bytes": 254300,
-      "elapsedMs": 965,
+      "elapsedMs": 736,
       "robotsNote": "Allow: /",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -388,7 +382,7 @@
       "httpStatus": 200,
       "hits": 65,
       "bytes": 68909,
-      "elapsedMs": 94,
+      "elapsedMs": 709,
       "robotsNote": "Allow: /",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -401,9 +395,9 @@
       "status": "ok",
       "detail": null,
       "httpStatus": 200,
-      "hits": 21,
+      "hits": 55,
       "bytes": 99453,
-      "elapsedMs": 730,
+      "elapsedMs": 646,
       "robotsNote": "該当ルールなし",
       "consecutiveFailures": 0,
       "staleSince": null
@@ -413,13 +407,15 @@
       "providerName": "mineo",
       "url": "https://mineo.jp/price/mypita/",
       "type": "pricing",
-      "status": "content-changed",
-      "detail": "料金が0件（期待1件以上）。構造変更の疑い [取得内容: 88518B / title=マイピタ｜料金表｜格安スマホ・格安SIM【mineo(マイネオ)】 / 先頭=マイピタ｜料金表｜格安スマホ・格安SIM【mineo(マイネオ)】 法人のお客さま お知らせ キャンペーン 特集 Brand Message mineoの 特長 料金・ サービス 端末 店舗 申込ガイド サポート コミュニティ マイページ お申し込み メニュー mineoの 特長 料金・ サービス 端末 店舗 申込ガイ]",
+      "status": "ok",
+      "detail": null,
       "httpStatus": 200,
-      "hits": 0,
+      "hits": 10,
+      "bytes": 88518,
+      "elapsedMs": 200,
       "robotsNote": "該当ルールなし",
-      "consecutiveFailures": 14,
-      "staleSince": "2026-12-01T10:00:34.152Z"
+      "consecutiveFailures": 0,
+      "staleSince": null
     }
   ]
 }
