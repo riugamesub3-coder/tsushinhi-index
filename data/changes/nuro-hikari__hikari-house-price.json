@@ -5,6 +5,38 @@
   "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
   "events": [
     {
+      "detectedAt": "2026-12-14T09:32:27.245Z",
+      "previousCollectedAt": "2026-12-13T09:08:15.231Z",
+      "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
+      "source": "pricing-page",
+      "needsReview": false,
+      "changes": [
+        {
+          "label": "ー キャンペーン ー キャッシュバック",
+          "before": [
+            15000
+          ],
+          "after": [
+            10000,
+            20000
+          ],
+          "delta": null
+        },
+        {
+          "label": "ガ(M) NURO 光(H) NURO 光(M)",
+          "before": [
+            15000
+          ],
+          "after": [
+            10000
+          ],
+          "delta": -5000
+        }
+      ],
+      "addedLabels": 4,
+      "removedLabels": 2
+    },
+    {
       "detectedAt": "2026-12-07T02:37:18.775Z",
       "previousCollectedAt": "2026-12-06T02:23:11.487Z",
       "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
@@ -689,6 +721,6 @@
       "removedLabels": 2
     }
   ],
-  "lastEventAt": "2026-12-07T02:37:18.775Z",
-  "totalEvents": 15
+  "lastEventAt": "2026-12-14T09:32:27.245Z",
+  "totalEvents": 16
 }
