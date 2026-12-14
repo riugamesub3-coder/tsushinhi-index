@@ -11,6 +11,7 @@ import { findBlocks, parseDefinitionLists, headingChains, stripNoise } from './l
 import { computeEffectiveMonthly, expandMonthly, dedupeAcrossPages } from './lib/effective.mjs';
 import { parseBenefitByEntry, gradesInService, readBasePriceList, readDiscountExemptGrades } from './adapters/so-net-hikari.mjs';
 import { recordOutcome, shouldFail, escalated } from './lib/failures.mjs';
+import { countPrices } from './lib/health-count.mjs';
 import { reconstructSeries, planSlug, planSlugsFor } from '../site/lib/series.mjs';
 import { staleInfo } from '../site/lib/stale.mjs';
 import { asDetailTable, declaresGatewayFee, foldLabelRows, identifyByAriaLabel, expandNumberElements, publishedAmount, extract as nuroExtract } from './adapters/nuro-hikari.mjs';
@@ -1025,4 +1026,14 @@ test('mineo: eSIM発行料が「未提供」など金額でなければ、eSIM�
   const out = mnRun(mnPrice({ fees: mnFees({ esim: 'eSIM未提供' }) }));
   assert.equal(mnFind(out, 'マイピタ / デュアル / 3GB / eSIM').adminFee, null);
   assert.equal(mnFind(out, 'マイピタ / デュアル / 3GB / SIMカード').adminFee, 4290);
+});
+
+// ── 死活確認の料金カウント（2026-12-14） ─────────────────────────
+test('死活確認: 金額と「円」が別の要素に分かれていても料金として数える（mineo マイピタ）', () => {
+  const html = '<p class="mypita-about-course-detail-price-monthly"><span>1,298</span>円/月</p><p><span>880</span> 円/月</p>';
+  assert.equal(countPrices(html), 2);
+});
+
+test('死活確認: 料金の無いページは0件（構造変更を見逃さない）', () => {
+  assert.equal(countPrices('<html><body><h1>ご利用頂けません</h1><script>var p="1,000円";</script></body></html>'), 0);
 });

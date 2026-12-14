@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { fetchWithRetry, checkRobots, sleep } from './lib/http.mjs';
 import { fetchNoticeItems } from './lib/notices.mjs';
 import { loadFailureState, saveFailureState, recordOutcome, shouldFail, reportFailures, escalated } from './lib/failures.mjs';
+import { countPrices, countMatches } from './lib/health-count.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -31,7 +32,6 @@ const ROOT = join(HERE, '..');
 const DELAY_MS = 1500;
 
 // 中身が期待どおりかの判定に使うパターン
-const PRICE_RE = [/[¥￥]\s?[\d,]{2,}/g, /[\d,]{2,}\s?円/g];
 const DATE_RE = [
   /20\d{2}\s?年\s?\d{1,2}\s?月\s?\d{1,2}\s?日/g,
   /20\d{2}[./-]\d{1,2}[./-]\d{1,2}/g,
@@ -158,7 +158,7 @@ async function checkOne(provider, page) {
     };
   }
 
-  const hits = count(res.text, type === 'notice' ? DATE_RE : PRICE_RE);
+  const hits = type === 'notice' ? countMatches(res.text, DATE_RE) : countPrices(res.text);
   const min = type === 'notice' ? MIN_DATE_HITS : MIN_PRICE_HITS;
 
   if (hits < min) {
@@ -184,10 +184,6 @@ async function checkOne(provider, page) {
     elapsedMs: res.elapsedMs,
     robotsNote: robots.note ?? robots.error,
   };
-}
-
-function count(html, patterns) {
-  return patterns.reduce((n, re) => n + (html.match(re)?.length ?? 0), 0);
 }
 
 function format(r) {
