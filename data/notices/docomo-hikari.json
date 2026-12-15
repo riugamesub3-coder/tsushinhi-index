@@ -5,6 +5,14 @@
   "firstCollectedAt": "2026-08-23T09:31:31.945Z",
   "notices": [
     {
+      "date": "2026-12-15",
+      "url": "https://www.docomo-fg.com/info/news_release/20261215_001.html",
+      "categories": [],
+      "relevant": false,
+      "firstSeenAt": "2026-12-15T15:27:14.186Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
       "date": "2026-12-14",
       "url": "https://www.docomo.ne.jp/info/news_release/2026/12/14_00.html",
       "categories": [],
@@ -1063,6 +1071,6 @@
       "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
     }
   ],
-  "lastCollectedAt": "2026-12-14T12:37:42.147Z",
-  "totalNotices": 122
+  "lastCollectedAt": "2026-12-15T15:27:14.186Z",
+  "totalNotices": 123
 }
