@@ -5,6 +5,14 @@
   "firstCollectedAt": "2026-08-23T09:31:30.121Z",
   "notices": [
     {
+      "date": "2026-12-17",
+      "url": "https://network.mobile.rakuten.co.jp/hikari/information/2026/1217_01/",
+      "categories": [],
+      "relevant": false,
+      "firstSeenAt": "2026-12-18T00:42:18.668Z",
+      "sourceUrl": "https://network.mobile.rakuten.co.jp/hikari/information/"
+    },
+    {
       "date": "2026-11-27",
       "url": "https://network.mobile.rakuten.co.jp/hikari/information/2026/1127_01/",
       "categories": [
@@ -357,6 +365,6 @@
       "sourceUrl": "https://network.mobile.rakuten.co.jp/hikari/information/"
     }
   ],
-  "lastCollectedAt": "2026-12-17T01:48:03.091Z",
-  "totalNotices": 38
+  "lastCollectedAt": "2026-12-18T00:42:18.668Z",
+  "totalNotices": 39
 }
