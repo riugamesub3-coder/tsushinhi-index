@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T00:39:06.857Z",
+  "updatedAt": "2026-12-19T23:57:07.837Z",
   "sources": {
     "effective:nuro-hikari": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "effective:rakuten-hikari": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
@@ -23,61 +23,61 @@
     },
     "health:https://www.nuro.jp/hikari/house/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.854Z",
+      "lastOkAt": "2026-12-19T23:57:07.835Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.nuro.jp/hikari/mansion/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.nuro.jp/news_release/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://support.biglobe.ne.jp/news/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://network.mobile.rakuten.co.jp/hikari/fee/pricelist/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://network.mobile.rakuten.co.jp/hikari/information/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.docomo.ne.jp/internet/hikari/charge/type_c/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.docomo.ne.jp/internet/hikari/charge/10g_type_c/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.docomo.ne.jp/info/news_release/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://flets-w.com/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
@@ -90,74 +90,76 @@
       "lastDetail": "料金が0件（期待1件以上）。構造変更の疑い [取得内容: 1386B / title=ご利用頂けません | So-net / 先頭=ご利用頂けません | So-net So-netトップ So-netをご利用頂きましてありがとうございます。 現在、セキュリティ強化およびお客様の情報保護を目的として、通信環境の安全な接続が確認できない場合、ご指定のページが参照できない場合があります。 お客様にはご不便をおかけいたしますが、何卒ご理解とご協力を賜ります]"
     },
     "health:https://www.softbank.jp/ybb/sbhikari/": {
-      "consecutive": 0,
+      "consecutive": 1,
       "lastOkAt": "2026-12-19T00:39:06.855Z",
-      "staleSince": null,
-      "lastStatus": "ok"
+      "staleSince": "2026-12-19T23:57:07.836Z",
+      "lastFailedAt": "2026-12-19T23:57:07.836Z",
+      "lastStatus": "blocked",
+      "lastDetail": "HTTP 403"
     },
     "health:https://www.au.com/internet/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://eonet.jp/go/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://flets.com/flets-hikari/next/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://flets.com/flets-hikari/priceplan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://setsuzoku.nifty.com/niftyhikari/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.nuro.jp/hikari/house/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.454Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.nuro.jp/hikari/mansion/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://network.mobile.rakuten.co.jp/hikari/fee/pricelist/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.docomo.ne.jp/internet/hikari/charge/type_c/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.docomo.ne.jp/internet/hikari/charge/10g_type_c/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://flets-w.com/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
@@ -170,38 +172,40 @@
       "lastDetail": "金額0点（期待3点以上）"
     },
     "prices:https://www.softbank.jp/ybb/sbhikari/": {
-      "consecutive": 0,
+      "consecutive": 1,
       "lastOkAt": "2026-12-19T00:37:33.151Z",
-      "staleSince": null,
-      "lastStatus": "ok"
+      "staleSince": "2026-12-19T23:55:43.455Z",
+      "lastFailedAt": "2026-12-19T23:55:43.455Z",
+      "lastStatus": "unreachable",
+      "lastDetail": "HTTP 403"
     },
     "prices:https://www.au.com/internet/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://eonet.jp/go/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://flets.com/flets-hikari/next/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://flets.com/flets-hikari/priceplan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://setsuzoku.nifty.com/niftyhikari/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
@@ -223,169 +227,169 @@
     },
     "effective:docomo-hikari": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.docomo.ne.jp/internet/hikari/charge/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://www.docomo.ne.jp/internet/hikari/1g_plan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.docomo.ne.jp/internet/hikari/charge/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://www.docomo.ne.jp/internet/hikari/1g_plan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "notices:https://www.nuro.jp/news_release/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:36:38.982Z",
+      "lastOkAt": "2026-12-19T23:54:56.014Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "notices:https://support.biglobe.ne.jp/news/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:36:38.982Z",
+      "lastOkAt": "2026-12-19T23:54:56.014Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "notices:https://network.mobile.rakuten.co.jp/hikari/information/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:36:38.982Z",
+      "lastOkAt": "2026-12-19T23:54:56.014Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "notices:https://www.docomo.ne.jp/info/news_release/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:36:38.982Z",
+      "lastOkAt": "2026-12-19T23:54:56.014Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://join.biglobe.ne.jp/ftth/hikari/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://join.biglobe.ne.jp/ftth/hikari/campaign/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://support.biglobe.ne.jp/jimu/ryokin/course/bighikari_3years.html": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://support.biglobe.ne.jp/jimu/ryokin/course/bighikari_10g.html": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "effective:biglobe-hikari": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://join.biglobe.ne.jp/ftth/hikari/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://join.biglobe.ne.jp/ftth/hikari/campaign/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://support.biglobe.ne.jp/jimu/ryokin/course/bighikari_3years.html": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://support.biglobe.ne.jp/jimu/ryokin/course/bighikari_10g.html": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://network.mobile.rakuten.co.jp/fee/saikyo-plan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://network.mobile.rakuten.co.jp/guide/commission/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "effective:rakuten-mobile": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://network.mobile.rakuten.co.jp/fee/saikyo-plan/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://network.mobile.rakuten.co.jp/guide/commission/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://mineo.jp/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "prices:https://mineo.jp/price/mypita/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:37:33.151Z",
+      "lastOkAt": "2026-12-19T23:55:43.455Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "effective:mineo": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:38:06.667Z",
+      "lastOkAt": "2026-12-19T23:56:12.602Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://mineo.jp/price/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     },
     "health:https://mineo.jp/price/mypita/": {
       "consecutive": 0,
-      "lastOkAt": "2026-12-19T00:39:06.855Z",
+      "lastOkAt": "2026-12-19T23:57:07.836Z",
       "staleSince": null,
       "lastStatus": "ok"
     }
