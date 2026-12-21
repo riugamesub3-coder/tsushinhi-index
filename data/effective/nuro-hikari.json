@@ -3,7 +3,7 @@
   "providerName": "NURO光",
   "channelId": "official",
   "category": "hikari",
-  "observedAt": "2026-12-19T23:56:03.136Z",
+  "observedAt": "2026-12-21T00:28:25.566Z",
   "formula": "実質月額 = ( 月額の合計 + 工事費の実負担額 + 事務手数料 + 必須オプション費用×加入必要月数 - キャッシュバック額 - その他割引の総額 ) ÷ 契約月数",
   "primaryHorizonMonths": 36,
   "sourceUrls": [
@@ -56,7 +56,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -108,9 +108,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -138,31 +138,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3701,
-          "total": 88820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4374,
-          "total": 157460,
+          "effectiveMonthly": 4163,
+          "total": 149880,
           "breakdown": {
             "monthlyTotal": 164160,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -215,7 +215,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -297,14 +297,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3284,
-          "total": 78820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -314,11 +314,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4389,
-          "total": 158020,
+          "effectiveMonthly": 4457,
+          "total": 160440,
           "breakdown": {
             "monthlyTotal": 174720,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -374,7 +374,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -426,9 +426,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -456,31 +456,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3701,
-          "total": 88820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3794,
-          "total": 136580,
+          "effectiveMonthly": 3583,
+          "total": 129000,
           "breakdown": {
             "monthlyTotal": 143280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -533,7 +533,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -615,14 +615,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3284,
-          "total": 78820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -632,11 +632,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3516,
-          "total": 126580,
+          "effectiveMonthly": 3583,
+          "total": 129000,
           "breakdown": {
             "monthlyTotal": 143280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -691,7 +691,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -743,9 +743,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -773,31 +773,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3701,
-          "total": 88820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4374,
-          "total": 157460,
+          "effectiveMonthly": 4163,
+          "total": 149880,
           "breakdown": {
             "monthlyTotal": 164160,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -849,7 +849,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -931,14 +931,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3284,
-          "total": 78820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -948,11 +948,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4389,
-          "total": 158020,
+          "effectiveMonthly": 4457,
+          "total": 160440,
           "breakdown": {
             "monthlyTotal": 174720,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1007,7 +1007,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1059,9 +1059,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1089,31 +1089,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3701,
-          "total": 88820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3794,
-          "total": 136580,
+          "effectiveMonthly": 3583,
+          "total": 129000,
           "breakdown": {
             "monthlyTotal": 143280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1165,7 +1165,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1247,14 +1247,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3284,
-          "total": 78820,
+          "effectiveMonthly": 3385,
+          "total": 81240,
           "breakdown": {
             "monthlyTotal": 95520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1264,11 +1264,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3516,
-          "total": 126580,
+          "effectiveMonthly": 3583,
+          "total": 129000,
           "breakdown": {
             "monthlyTotal": 143280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1323,7 +1323,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1375,9 +1375,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1405,31 +1405,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2701,
-          "total": 64820,
+          "effectiveMonthly": 2385,
+          "total": 57240,
           "breakdown": {
             "monthlyTotal": 71520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3377,
-          "total": 121580,
+          "effectiveMonthly": 3167,
+          "total": 114000,
           "breakdown": {
             "monthlyTotal": 128280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1481,7 +1481,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1563,14 +1563,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2284,
-          "total": 54820,
+          "effectiveMonthly": 2385,
+          "total": 57240,
           "breakdown": {
             "monthlyTotal": 71520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1580,11 +1580,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3613,
-          "total": 130060,
+          "effectiveMonthly": 3680,
+          "total": 132480,
           "breakdown": {
             "monthlyTotal": 146760,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1639,7 +1639,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1691,9 +1691,9 @@
       },
       "cashbacks": [
         {
-          "amount": 10000,
+          "amount": 20000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 10,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1721,31 +1721,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2701,
-          "total": 64820,
+          "effectiveMonthly": 2385,
+          "total": 57240,
           "breakdown": {
             "monthlyTotal": 71520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 2794,
-          "total": 100580,
+          "effectiveMonthly": 2583,
+          "total": 93000,
           "breakdown": {
             "monthlyTotal": 107280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 10000,
+            "cashbackCounted": 20000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1797,7 +1797,7 @@
         }
       ],
       "monthlyNote": "ホームゲートウェイ（Wi-Fiルーター）料金を含む（NUROが必須としているため）",
-      "adminFee": 3300,
+      "adminFee": 5720,
       "constructionFee": {
         "list": 55000,
         "installmentMonths": 36,
@@ -1879,14 +1879,14 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-19T23:56:03.136Z",
+      "observedAt": "2026-12-21T00:28:25.566Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2284,
-          "total": 54820,
+          "effectiveMonthly": 2385,
+          "total": 57240,
           "breakdown": {
             "monthlyTotal": 71520,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
@@ -1896,11 +1896,11 @@
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 2516,
-          "total": 90580,
+          "effectiveMonthly": 2583,
+          "total": 93000,
           "breakdown": {
             "monthlyTotal": 107280,
-            "adminFee": 3300,
+            "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
             "cashbackCounted": 20000,
