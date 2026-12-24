@@ -5,6 +5,16 @@
   "firstCollectedAt": "2026-08-23T09:31:28.541Z",
   "notices": [
     {
+      "date": "2026-12-24",
+      "url": "https://support.biglobe.ne.jp/kiyaku/youten270128.html",
+      "categories": [
+        "plan-change"
+      ],
+      "relevant": true,
+      "firstSeenAt": "2026-12-24T01:31:28.580Z",
+      "sourceUrl": "https://support.biglobe.ne.jp/news/"
+    },
+    {
       "date": "2026-12-10",
       "url": "https://support.biglobe.ne.jp/news/news804.html",
       "categories": [],
@@ -582,6 +592,6 @@
       "sourceUrl": "https://support.biglobe.ne.jp/news/"
     }
   ],
-  "lastCollectedAt": "2026-12-23T01:27:11.629Z",
-  "totalNotices": 64
+  "lastCollectedAt": "2026-12-24T01:31:28.580Z",
+  "totalNotices": 65
 }

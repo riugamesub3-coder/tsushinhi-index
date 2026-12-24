@@ -3,7 +3,7 @@
   "providerId": "softbank-hikari",
   "providerName": "ソフトバンク光",
   "url": "https://www.softbank.jp/ybb/sbhikari/",
-  "collectedAt": "2026-12-23T01:27:48.124Z",
+  "collectedAt": "2026-12-24T01:32:04.656Z",
   "points": [
     {
       "label": "・ 「SoftBank 光・1ギガへチェンジ！",
@@ -61,6 +61,16 @@
       "raw": "31,680円"
     },
     {
+      "label": "スタンダード",
+      "value": 1790,
+      "raw": "1,790円"
+    },
+    {
+      "label": "プレミアム",
+      "value": 2590,
+      "raw": "2,590円"
+    },
+    {
       "label": "ホームゲートウェイ（S）の月額料金",
       "value": 550,
       "raw": "550円"
@@ -99,6 +109,11 @@
       "label": "回線工事費",
       "value": 5280,
       "raw": "5,280円"
+    },
+    {
+      "label": "広告つきスタンダード",
+      "value": 990,
+      "raw": "990円"
     },
     {
       "label": "月＋指定オプション",

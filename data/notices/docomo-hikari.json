@@ -5,6 +5,16 @@
   "firstCollectedAt": "2026-08-23T09:31:31.945Z",
   "notices": [
     {
+      "date": "2026-12-23",
+      "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261223111000.pdf",
+      "categories": [
+        "campaign"
+      ],
+      "relevant": true,
+      "firstSeenAt": "2026-12-24T01:31:35.016Z",
+      "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
+    },
+    {
       "date": "2026-12-21",
       "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261221_g1.pdf",
       "categories": [
@@ -1115,6 +1125,6 @@
       "sourceUrl": "https://www.docomo.ne.jp/info/news_release/"
     }
   ],
-  "lastCollectedAt": "2026-12-23T01:27:17.803Z",
-  "totalNotices": 128
+  "lastCollectedAt": "2026-12-24T01:31:35.016Z",
+  "totalNotices": 129
 }
