@@ -3,6 +3,275 @@
   "providerName": "NURO光",
   "events": [
     {
+      "detectedAt": "2026-12-28T01:17:41.296Z",
+      "changes": [
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "戸建て / 2ギガ / 2年割",
+          "planLabel": "戸建て / NURO 光(H) / 2年割",
+          "horizonMonths": 36,
+          "before": 4163,
+          "after": 4302,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "戸建て / 10ギガ / 2年割",
+          "planLabel": "戸建て / NURO 光 10ギガ(H) / 2年割",
+          "horizonMonths": 36,
+          "before": 4457,
+          "after": 4318,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "戸建て / 2ギガ / U29応援割",
+          "planLabel": "戸建て / NURO 光(H) / U29応援割",
+          "horizonMonths": 36,
+          "before": 3583,
+          "after": 3722,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "戸建て / 10ギガ / U29応援割",
+          "planLabel": "戸建て / NURO 光 10ギガ(H) / U29応援割",
+          "horizonMonths": 36,
+          "before": 3583,
+          "after": 3444,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/house/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光(H) / 2年割",
+          "planLabel": "マンション / NURO 光(H) / 2年割",
+          "horizonMonths": 36,
+          "before": 4163,
+          "after": 4302,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光 10ギガ(H) / 2年割",
+          "planLabel": "マンション / NURO 光 10ギガ(H) / 2年割",
+          "horizonMonths": 36,
+          "before": 4457,
+          "after": 4318,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光(H) / U29応援割",
+          "planLabel": "マンション / NURO 光(H) / U29応援割",
+          "horizonMonths": 36,
+          "before": 3583,
+          "after": 3722,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光 10ギガ(H) / U29応援割",
+          "planLabel": "マンション / NURO 光 10ギガ(H) / U29応援割",
+          "horizonMonths": 36,
+          "before": 3583,
+          "after": 3444,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光(M) / 2年割",
+          "planLabel": "マンション / NURO 光(M) / 2年割",
+          "horizonMonths": 36,
+          "before": 3167,
+          "after": 3306,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光 10ギガ(M) / 2年割",
+          "planLabel": "マンション / NURO 光 10ギガ(M) / 2年割",
+          "horizonMonths": 36,
+          "before": 3680,
+          "after": 3541,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光(M) / U29応援割",
+          "planLabel": "マンション / NURO 光(M) / U29応援割",
+          "horizonMonths": 36,
+          "before": 2583,
+          "after": 2722,
+          "effectiveMonthlyDelta": 139,
+          "direction": "up",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 15000,
+              "delta": -5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        },
+        {
+          "type": "effective-monthly-changed",
+          "planKey": "マンション / NURO 光 10ギガ(M) / U29応援割",
+          "planLabel": "マンション / NURO 光 10ギガ(M) / U29応援割",
+          "horizonMonths": 36,
+          "before": 2583,
+          "after": 2444,
+          "effectiveMonthlyDelta": -139,
+          "direction": "down",
+          "cause": [
+            {
+              "field": "cashbackCounted",
+              "label": "キャッシュバック",
+              "before": 20000,
+              "after": 25000,
+              "delta": 5000
+            }
+          ],
+          "needsReview": false,
+          "sourceUrl": "https://www.nuro.jp/hikari/mansion/price/",
+          "previousObservedAt": "2026-12-27T00:55:04.271Z"
+        }
+      ]
+    },
+    {
       "detectedAt": "2026-12-21T00:28:25.566Z",
       "changes": [
         {
@@ -3590,6 +3859,6 @@
       ]
     }
   ],
-  "lastEventAt": "2026-12-21T00:28:25.566Z",
-  "totalEvents": 13
+  "lastEventAt": "2026-12-28T01:17:41.296Z",
+  "totalEvents": 14
 }

@@ -3,7 +3,7 @@
   "providerName": "NURO光",
   "channelId": "official",
   "category": "hikari",
-  "observedAt": "2026-12-27T00:55:04.271Z",
+  "observedAt": "2026-12-28T01:17:41.296Z",
   "formula": "実質月額 = ( 月額の合計 + 工事費の実負担額 + 事務手数料 + 必須オプション費用×加入必要月数 - キャッシュバック額 - その他割引の総額 ) ÷ 契約月数",
   "primaryHorizonMonths": 36,
   "sourceUrls": [
@@ -108,9 +108,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -138,31 +138,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3593,
+          "total": 86240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4163,
-          "total": 149880,
+          "effectiveMonthly": 4302,
+          "total": 154880,
           "breakdown": {
             "monthlyTotal": 164160,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -267,9 +267,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -297,31 +297,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3177,
+          "total": 76240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4457,
-          "total": 160440,
+          "effectiveMonthly": 4318,
+          "total": 155440,
           "breakdown": {
             "monthlyTotal": 174720,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -426,9 +426,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -456,31 +456,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3593,
+          "total": 86240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3583,
-          "total": 129000,
+          "effectiveMonthly": 3722,
+          "total": 134000,
           "breakdown": {
             "monthlyTotal": 143280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -585,9 +585,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -615,31 +615,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3177,
+          "total": 76240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3583,
-          "total": 129000,
+          "effectiveMonthly": 3444,
+          "total": 124000,
           "breakdown": {
             "monthlyTotal": 143280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -743,9 +743,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -773,31 +773,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3593,
+          "total": 86240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4163,
-          "total": 149880,
+          "effectiveMonthly": 4302,
+          "total": 154880,
           "breakdown": {
             "monthlyTotal": 164160,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -901,9 +901,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -931,31 +931,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3177,
+          "total": 76240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 4457,
-          "total": 160440,
+          "effectiveMonthly": 4318,
+          "total": 155440,
           "breakdown": {
             "monthlyTotal": 174720,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1059,9 +1059,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1089,31 +1089,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3593,
+          "total": 86240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3583,
-          "total": 129000,
+          "effectiveMonthly": 3722,
+          "total": 134000,
           "breakdown": {
             "monthlyTotal": 143280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1217,9 +1217,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1247,31 +1247,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 3385,
-          "total": 81240,
+          "effectiveMonthly": 3177,
+          "total": 76240,
           "breakdown": {
             "monthlyTotal": 95520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3583,
-          "total": 129000,
+          "effectiveMonthly": 3444,
+          "total": 124000,
           "breakdown": {
             "monthlyTotal": 143280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1375,9 +1375,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1405,31 +1405,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2385,
-          "total": 57240,
+          "effectiveMonthly": 2593,
+          "total": 62240,
           "breakdown": {
             "monthlyTotal": 71520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3167,
-          "total": 114000,
+          "effectiveMonthly": 3306,
+          "total": 119000,
           "breakdown": {
             "monthlyTotal": 128280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1533,9 +1533,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1563,31 +1563,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2385,
-          "total": 57240,
+          "effectiveMonthly": 2177,
+          "total": 52240,
           "breakdown": {
             "monthlyTotal": 71520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 3680,
-          "total": 132480,
+          "effectiveMonthly": 3541,
+          "total": 127480,
           "breakdown": {
             "monthlyTotal": 146760,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1691,9 +1691,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 15000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 15,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1721,31 +1721,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2385,
-          "total": 57240,
+          "effectiveMonthly": 2593,
+          "total": 62240,
           "breakdown": {
             "monthlyTotal": 71520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 2583,
-          "total": 93000,
+          "effectiveMonthly": 2722,
+          "total": 98000,
           "breakdown": {
             "monthlyTotal": 107280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 15000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
@@ -1849,9 +1849,9 @@
       },
       "cashbacks": [
         {
-          "amount": 20000,
+          "amount": 25000,
           "receiveAtMonth": 18,
-          "note": "キャンペーン キャッシュバック 20,000円（18か月目）"
+          "note": "キャンペーン キャッシュバック 25,000円（18か月目）"
         }
       ],
       "requiredOptions": [],
@@ -1879,31 +1879,31 @@
         }
       ],
       "verified": true,
-      "observedAt": "2026-12-27T00:55:04.271Z",
+      "observedAt": "2026-12-28T01:17:41.296Z",
       "effective": {
         "24": {
-          "effectiveMonthly": 2385,
-          "total": 57240,
+          "effectiveMonthly": 2177,
+          "total": 52240,
           "breakdown": {
             "monthlyTotal": 71520,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
           "missing": []
         },
         "36": {
-          "effectiveMonthly": 2583,
-          "total": 93000,
+          "effectiveMonthly": 2444,
+          "total": 88000,
           "breakdown": {
             "monthlyTotal": 107280,
             "adminFee": 5720,
             "constructionBorne": 0,
             "optionTotal": 0,
-            "cashbackCounted": 20000,
+            "cashbackCounted": 25000,
             "otherDiscounts": 0,
             "excludedCashback": []
           },
